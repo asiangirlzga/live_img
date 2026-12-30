@@ -1,0 +1,11 @@
+streamlit
+torch
+git+https://github.com/huggingface/diffusers
+transformers
+accelerate
+bitsandbytes
+sentencepiece
+ftfy
+imageio
+imageio-ffmpeg
+pillow
